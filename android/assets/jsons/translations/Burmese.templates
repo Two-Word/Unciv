@@ -4,53 +4,55 @@
 
 # Equivalent of a space in your language
 # If your language doesn't use spaces, just add "" as a translation, otherwise " "
-" " = 
+" " = " "
 
 # If the first word in a sentence starts with a capital letter in your language,
 # put the english word 'true' behind the '=', otherwise 'false'.
 # Don't translate these words to your language, only put 'true' or 'false'.
-StartWithCapitalLetter = 
+StartWithCapitalLetter = false
 
 # See the "Trigger notifications" header elsewhere in this file.
 # Since each cause can be paired with each effect we need to create the final string by adding them together.
 # If your language puts the effect before the cause - like {Gained [2] [Worker] unit(s)} {due to constructing [The Pyramids]} -
 # put the english word 'true' behind the '=', otherwise 'false'.
 # Don't translate these words to your language, only put 'true' or 'false'. Defaults to 'true'.
-EffectBeforeCause = 
+EffectBeforeCause = false
 
 # Place conditionals before or after the body of the unique:
 # Example: In the unique "+20% Strength <for [unitFilter] units>", should the <for [unitFilter] units>
 # be translated before or after the "+20% Strength"?
 # It should be translated with only the untranslated english word 'before' or 'after', without the quotes.
-ConditionalsPlacement = 
+ConditionalsPlacement = before
 
 # Reorder conditionals (optional):
 # This determines the exact ordering of all conditionals that are to be translated.
 # Please see the wiki for details how it works, and what the default is.
 # If you use it, make sure to include the `<` `>` brackets for each, use generic placeholders (untranslated),
 # each conditional is listed only once, and each is an actual UniqueType as listed in the wiki for modders.
-ConditionalsOrder = 
+ConditionalsOrder = ""
 
 # Diacritics Support:
 # See https://yairm210.github.io/Unciv/Translating/Translating/#diacritics-support for details!
 # Most languages will not need these, feel free to ignore, or use "" to avoid the "requires translation" mark. Do NOT translate the "key" to the left of the equals sign!
-diacritics_support = 
-unicode_block_start_character = 
-unicode_block_end_character = 
-left_joining_diacritics = 
-right_joining_diacritics = 
-left_and_right_joiners = 
+diacritics_support = true
+unicode_block_start_character = U+1000
+unicode_block_end_character = U+109F
+left_joining_diacritics = U+1031 U+103C U+1084
+right_joining_diacritics = U+102B U+102C U+102D U+102E U+102F U+1030 U+1032 U+1033 U+1034 U+1035 U+1036 U+1037 U+1038 U+1039 U+103A U+103B U+103D U+103E U+1056 U+1057 U+105E U+105F U+1060 U+1062 U+1063 U+1064 U+1067 U+1068 U+1069 U+106A U+106B U+106C U+106D U+1071 U+1072 U+1073 U+1074 U+1082 U+1083 U+1085 U+1086 U+1087 U+1088 U+1089 U+108A U+108B U+108C U+108D U+108F U+109A U+109B U+109C U+109D
+left_and_right_joiners = ""
 
 # Fastlane
 # These will be automatically copied to the fastlane descriptions used by F-Droid. Their keys are not as usual the english original, please read those directly as linked.
 
 # Documentation: https://f-droid.org/en/docs/Build_Metadata_Reference/#Summary
 # English to translate: https://github.com/yairm210/Unciv/blob/master/fastlane/metadata/android/en-US/short_description.txt
-Fastlane_short_description = 
+Fastlane_short_description = Open Source 4X လူ့အဖွဲ့အစည်းထူထောင်ရေး ဂိမ်း
 
 # Documentation: https://f-droid.org/en/docs/Build_Metadata_Reference/#Description
 # English to translate: https://github.com/yairm210/Unciv/blob/master/fastlane/metadata/android/en-US/full_description.txt
-Fastlane_full_description = 
+Fastlane_full_description = အကျော်ကြားဆုံး လူ့အဖွဲ့အစည်းထူထောင်ရေး ဂိမ်းကို Open Source အဖြစ် ပြန်လည်ဆန်းသစ်ခြင်း။ မြန်ဆန်၊ သေးငယ်၊ ကြော်ငြာကင်းကွယ်၍ အမြဲထာဝရအလကားရနေမည်။ သင်ကိုယ်တိုင် ကိုယ်ပိုင်လူ့အဖွဲ့အစည်းတွေတည်ထောင်၊ နည်းပညာတွေသုတေသနလုပ်၊ မြို့တွေကိုချဲ့ထွင်ပြီး အန္တရာယ်တွေကို နှိမ်နင်းလိုက်ပါ။ တောင်းဆိုစရာလား။ Bug တွေလား။ ဒါမှမဟုတ်ဘဲ Development မှာကိုယ်တိုင်ပါဝင်ချင်တာလား။ ဒီလင့်ကိုသာလာခဲ့ပါ https://github.com/yairm210/Unciv/issues မေးစရာရှိသလား။ ဝေဖန်စရာရှိသလား။ Discord မှာသာလာပြောပါ။ https://discord.gg/bjrB4Xw ;) ဂိမ်းကို မိခင်ဘာသာပြန်ချင်ရင် ဒီကိုလာပါ https://yairm210.github.io/Unciv/Translating/Translating/ ကမ္ဘာကြီးကစောင့်နေပါတယ်။ လောကဓံရဲ့စမ်းသပ်မှုတွေကို ကြံ့ကြံ့ခံပြီး ကမ္ဘာတည်သ၍တည်နေမည့် ဧကရာဇပြည်ထောင်ကြီးတည်မည်လော။ ဆော့ကစားသူတွေထပ်မံဒေါင်းလုတ်ဒ်လုပ်မည့် ဖိုင်များနှင့် လူအများနှင့် တွဲဆော့မည့် Feature များအတွက် 'have full network access' ဆိုသည့် ခွင့်ပြုချက်ပေးထားဖို့လိုပါမယ်။ အခြားသော ဖော်ပြထားသည့် ခွင့်ပြုချက်များသည် လူအများနှင့်တွဲဆော့မည့် အလှည့်အတွက် အသိပေးချက်ကို တပ်ဆင်သည့် API ထဲတွင် ပါဝင်ပြီးသားဖြစ်သည်။ အင်တာနက်အတွက် ခွင့်ပြုချက်များသည် Mod များနှင့် ၎င်းတို့အား ဒေါင်းလုတ်ဒ်လုပ်ရန်၊ သီချင်းမျာကို ဒေါင်းလုတ်ဒ်လုပ်ရန်နှင့် လူအများနှင့်တွဲဆော့သည့် ဂိမ်းများကို တင်ရန် (သို့) ဒေါင်းလုတ်ဒ်လုပ်ရန် ဖြစ်ပါသည်။ ဖော်ပြထားသည်မှလွဲ၍ အခြားသော အင်တာနက်ချိတ်ဆက်မှုများကို Unciv မှ ပြုလုပ်သွားမည်မဟုတ်ပါ။
+
+
 
 
 ########################### Normal Translations ###########################
@@ -58,73 +60,73 @@ Fastlane_full_description =
 # https://yairm210.github.io/Unciv/Translating/Translating/
 
 # General
-Delete = 
+Delete = ဖျက်မည်
 
 # Base ruleset names
-Civ V - Vanilla = 
-Civ V - Gods & Kings = 
+Civ V - Vanilla = Civ V - ရိုးရိုး
+Civ V - Gods & Kings = Civ V - နတ်ဘုရားများနှင့် ရှင်ဘုရင်များ
 
 # Crash screen
 
-An unrecoverable error has occurred in Unciv: = 
-If this keeps happening, you can try disabling mods. = 
-You can also report this on the issue tracker. = 
-Copy = 
-Error report copied. = 
-Open Issue Tracker = 
-Please copy the error report first. = 
-Close Unciv = 
+An unrecoverable error has occurred in Unciv: = ဖြေရှင်းမရသည့် ပြဿနာတစ်ခု Unciv ထဲတွင်ဖြစ်ပွားသွားပါသည်။ ။ 
+If this keeps happening, you can try disabling mods. = ယခုလို ဆက်ဖြစ်နေလျှင် Mod များအားပိတ်ကြည့်၍ ပြန်လည်စမ်းဝင်ကြည့်နိုင်ပါသည်။ 
+You can also report this on the issue tracker. = ဤပြဿနာအား ပြဿနာထောက်လှမ်းရေးတွင်လည်း တင်ပြနိုင်ပါသည်။ 
+Copy = ကူးယူရန်
+Error report copied. = ပြဿနာတင်ပြချက်ကို ကူးယူပြီးပါပြီ။ 
+Open Issue Tracker = ပြဿနာထောက်လှမ်းရေးကို ဖွင့်မည်
+Please copy the error report first. = ပြဿနာတင်ပြချက်ကို အရင်ကူးယူပါ။ 
+Close Unciv = Unciv ကို ပိတ်မည်
 
 # Buildings
 
-Unsellable = 
-Not displayed as an available construction unless [building] is built = 
-Not displayed as an available construction without [resource] = 
-Cannot be hurried = 
+Unsellable = ရောင်း၍မရ
+Not displayed as an available construction unless [building] is built = [building] မဆောက်ထားသေးသ၍ ရရှိနိုင်သောဆောက်လုပ်ရေးအဖြစ်မပြသပါ
+Not displayed as an available construction without [resource] = [resource] မရှိသေးသ၍ ရရှိနိုင်သောဆောက်လုပ်ရေးအဖြစ်မပြသပါ
+Cannot be hurried = အလျင်လို၍ မရ
 
-Choose a free great person = 
-Get [unitName] = 
+Choose a free great person = အားလပ်နေသော ပုဂ္ဂိုလ်ထူးကို ရွေးချယ်ပါ
+Get [unitName] = [unitName] ရရှိ
 
 Hydro Plant = 
-[buildingName] obsoleted = 
+[buildingName] obsoleted = ရေအားစက်ရုံ [buildingName] သုံး၍မရတော့
 
 # City naming when list exhausted
 
-New [cityName] = 
-Neo [cityName] = 
-Nova [cityName] = 
-Altera [cityName] = 
+New [cityName] = [cityName] မြို့သစ်
+Neo [cityName] = [cityName] ဖန်ဆင်းမှုသစ်
+Nova [cityName] = [cityName] မြို့တဒင်္ဂ
+Altera [cityName] = [cityName] မြို့ခြား
 # Used in the rare case a city-state conquers some city then loses its capital
-New [civName]\n(formerly known as [cityName]) = 
+New [civName]\n(formerly known as [cityName]) = [civName] အသစ်\n(ယခင် [cityName]) 
 
 # Diplomacy,Trade,Nations
 
-Requires [buildingName] to be built in the city = 
-Requires [buildingName] to be built in all cities = 
-Provides a free [buildingName] in the city = 
-Requires improved [resource] near city = 
-Requires at least one of the following resources improved near the city: = 
-Wonder is being built elsewhere = 
-National Wonder is being built elsewhere = 
-Requires a [buildingName] in all [cityFilter] cities = 
-Show [city] = 
-Show cities missing requirements = 
-[amount] cities need a [building] to allow construction of [construction] = 
-Requires a [buildingName] in at least [amount] of [cityFilter] cities = 
-[buildingName] required: = 
-Requires a [buildingName] in this city = 
-Cannot be built with [buildingName] = 
-Consumes [amount] [resource] = 
-Need [amount] more [resource] = 
-[amount] available = 
-Required tech: [requiredTech] = 
-Requires [PolicyOrNationalWonder] = 
-Cannot be purchased = 
-Can only be purchased = 
-See also = 
-Use default promotions = 
-Default promotions for [unitName] = 
-Statuses = 
+Requires [buildingName] to be built in the city = မြို့ထဲ [buildingName]ဆောက်ရန် လိုအပ်ပါသည်
+Requires [buildingName] to be built in all cities = မြို့တိုင်းတွင် [buildingName]ဆောက်ရန်လိုအပ်ပါသည်
+Provides a free [buildingName] in the city = မြို့ထဲတွင် [buildingName] အလကားထောက်ပံ့ပေးပါသည်
+Requires improved [resource] near city = မြို့နားတွင် မွမ်းမံထားသည့် [resource] လိုအပ်ပါသည်
+Requires at least one of the following resources improved near the city: = ဖော်ပြပါ ရင်းမြစ်များမှအနည်းဆုံးတစ်ခုကို မြို့နားတွင် မွမ်းမံထားရန်လိုပါသည်
+Wonder is being built elsewhere = အခြားနေရာတွင် အံ့ဖွယ်တစ်ခုတည်ဆောက်နေပြီဖြစ်သည်
+National Wonder is being built elsewhere = နိုင်ငံတော်အံ့ဖွယ်ကို အခြားနေရာတွင် တည်ဆောက်နေပြီဖြစ်သည်
+Requires a [buildingName] in all [cityFilter] cities = [cityFilter] မြို့ထဲတိုင်းတွင် [buildingName] လိုအပ်ပါသည်
+Show [city] = [city] ပြသ
+Show cities missing requirements = မြို့များ၏ လိုနေသောအရာများကို ပြသ
+[amount] cities need a [building] to allow construction of [construction] = [construction] တည်ဆောက်ရန် မြို့ [amount] မြို့ထဲတွင် [building] လိုအပ်ပါသည်
+Requires a [buildingName] in at least [amount] of [cityFilter] cities = အနည်းဆုံး [amount] မြို့သော [cityFilter] မြို့ထဲတွင် [buildingName] လိုအပ်ပါသည်
+[buildingName] required: = [buildingName] လိုအပ်ပါသည်
+Requires a [buildingName] in this city = သည်မြို့တွင် [buildingName] လိုအပ်ပါသည်
+Cannot be built with [buildingName] = [buildingName] နှင့်ဆောက်၍ မရ
+Consumes [amount] [resource] = [amount] ခုသော [resources] များကို သုံးစွဲသည်
+Need [amount] more [resource] = [amount] ခုသော [resource] များထပ်မံလိုအပ်သည်
+[amount] available = [amount] ခုရရှိနိုင်
+Required tech: [requiredTech] = လိုအပ်သောနည်းပညာ။ ။ [requiredTech]
+Requires [PolicyOrNationalWonder] = [PolicyOrNationalWonder] လိုအပ်
+Cannot be purchased = ဝယ်၍မရ
+Can only be purchased = ဝယ်ယူ၍ပဲရနိုင်မည်
+See also = ထပ်မံသိရှိရန်
+Use default promotions = နဂိုရာထူတိုးမြှင့်ခြင်းသာ အသုံးပြုမည်
+Default promotions for [unitName] = [unitName] အတွက် နဂို ရာထူးသာတိုး
+Statuses = ရုပ်တုများ
 
 Requires at least one of the following: = 
 Requires all of the following: = 
